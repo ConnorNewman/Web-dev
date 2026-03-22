@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+   <title>The Wondering Photographer - Travel Photography Prints</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <!-- Main heading – only one <h1> per page -->
+    <h1>The Wondering Photographer</h1>
+    
+    <!-- <nav> + aria-label = clearer for screen readers -->
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#about">About me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-wrapper">
+
+    <main>
+      <!-- Hidden heading gives screen readers better context -->
+      <h2 class="visually-hidden">Travel Photography Prints</h2>
+
+      <div class="gallery">
+        
+        <article class="photo-card">
+          <!-- alt text (description of the image) is required for accessibility -->
+          <img 
+            src="oceanphoto.jpg" 
+            alt="Family on ice shelf looking at cold Arctic ocean at sunset in Greenland"
+          >
+          <div class="photo-info">
+            <p>This was from a fabulous trip to the coast of Greenland with my family. The water was lovely - but very cold!</p>
+            <!-- Button = works with keyboard and screen readers -->
+            <button type="button" class="add-to-basket">Add to basket</button>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <img 
+            src="bridgephoto.jpg" 
+            alt="Golden Gate Bridge towers against blue sky in San Francisco"
+          >
+          <div class="photo-info">
+            <!-- Whoever wrote this caption clearly has no idea where the Golden Gate Bridge is located. -->
+            <p>A picture of the Golden Gate Bridge. New York! …wait, no - San Francisco!</p> 
+            <br>
+            <button type="button" class="add-to-basket">Add to basket</button>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <img 
+            src="valleyphoto.jpg" 
+            alt="Wide view of a river in Greenland with deep blue water and mountains"
+          >
+          <div class="photo-info">
+            <p>Another great photo from Greenland. It's a river valley where a glacier used to be.</p>
+            <button type="button" class="add-to-basket">Add to basket</button>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <img 
+            src="waterfallphoto.jpg" 
+            alt="Tall waterfall falling over green mossy rocks"
+          >
+          <div class="photo-info">
+            <p>The waterfall made such a lovely sound. I could have fallen asleep!</p>
+            <br>
+            <button type="button" class="add-to-basket">Add to basket</button>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <footer>
+      <p>Copyright © The Wondering Photographer 2018 - All photographs are available as high-quality prints.</p>
+    </footer>
+
+  </div>
+
+  <!-- Cart button stays visible – has aria-label (aria-label provides additional context for screen readers)-->
+<a 
+  href="checkout.html"
+  class="cart-button"
+  aria-label="View shopping basket - proceed to checkout"  
+ 
+  title="Proceed to checkout"
+>
+  <!-- standard shopping cart Unicode emoji (using Windows KEY + . combination). Didn't like the .svg version -->
+    🛒
+</a>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;  /* font type */
+  line-height: 1.6;                           /* makes lines comfortable to read */
+  color: #000000;                             /* black text for normal paragraphs */
+  background: #d6d6d6c7;                        /*  gray page background */
+  min-height: 100vh;                          /* page always fills the screen height */
+  padding: 40px 20px;                         /* breathing room around the edges */
+}
+
+/* The main white card that holds everything */
+.container {
+  max-width: 900px;               /* keeps the content from getting too wide */
+  margin: 0 auto;                 /* centers the card on the page */
+  background: white;
+  padding: 50px 40px;             /* space inside the white box */
+  border-radius: 12px;            /* soft rounded corners */
+  box-shadow: 0 6px 24px rgba(0,0,0,0.1);  /* shadow underneath the box*/
+}
+
+/* ────────────────────────────────────────────────
+   ALL HEADINGS AND BIG TITLES
+───────────────────────────────────────────────── */
+h1, h2, h3,
+.subtitle {
+  font-family: Impact;  /* font type */
+  color: #3d841f;                 /* green color for titles */
+  margin: 1.4em 0 0.6em;          /* space above and below each heading */
+  font-weight: normal;
+  letter-spacing: 0.6px;          /* gaps between letters for style */
+}
+
+h1 {
+  font-size: 3.2rem;              /* extra large size for main titles */
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.4rem;
+}
+
+.subtitle {
+  font-size: 2.4rem;
+  text-align: center;
+  margin: 0.1em 0 1.4em;
+}
+
+/* Centers any text that has class="centered" */
+.centered {
+  text-align: center;
+}
+
+/* ────────────────────────────────────────────────
+   THE GREEN "DID YOU KNOW?" BOX
+───────────────────────────────────────────────── */
+.highlight-box {
+  color: #3d841f;                 /*  green color for titles */
+  background: #3d841f;            /*  green background */
+  color: white;                   /* white letters so they are easy to read */
+  padding: 28px;                  /* space inside the green box */
+  margin: 2.8em 0 0.8em 0;        /* space above the box + smaller space below the box */
+  border-radius: 10px;            /* rounded corners */
+  
+  font-style: normal;
+  font-size: 1.12rem;
+  line-height: 1.5;
+}
+
+.highlight-box strong {
+  font-family: Impact;
+  font-style: normal;             
+  font-size: 2.4rem;
+  letter-spacing: 0.6px;
+  display: block;
+  margin-bottom: 0.35em;
+}
+
+/* ────────────────────────────────────────────────
+   SPACE BEFORE THE "TO THE FUTURE" SECTION
+───────────────────────────────────────────────── */
+.future {
+  margin: 1.5em 0 1.2em;          /* controls extra space above this heading */
+}
+

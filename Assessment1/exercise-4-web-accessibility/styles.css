@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #fefaf9;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+/* Hides text visually but keeps it for screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.page-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 0 1.5rem;
+  background: #1da7cd; /* Light blue background for header. that pink was horrendous. */
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  padding: 1rem 0 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Shows an outline when using Tab key – helps people who navigate with keyboard */
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+main {
+  padding: 2rem 0;
+}
+
+/* grid – works on phones and computers */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2.5rem;
+}
+
+.photo-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.photo-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.add-to-basket {
+  background: #0066cc;
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-to-basket:hover,
+.add-to-basket:focus {
+  background: #0055aa;
+}
+
+/* focus ring for shopping button – required for accessibility */
+.add-to-basket:focus {
+  box-shadow: 0 0 0 4px rgba(0, 102, 204, 0.3);
+  outline: none;
+}
+
+.cart-button {
+  position: fixed;
+  top: 1.5rem;
+  right: 2rem;
+  background: #1da7cd;
+  color: white;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-button:hover,
+.cart-button:focus {
+  transform: scale(1.1);
+}
+
+/* Clear focus ring for keyboard users */
+.cart-button:focus {
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: #555;
+  font-size: 0.95rem;
+  border-top: 1px solid #ddd;
+  margin-top: 3rem;
+}
